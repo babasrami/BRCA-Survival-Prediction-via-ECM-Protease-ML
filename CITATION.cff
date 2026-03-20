@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Breast Cancer ECM Protease Survival Analysis Pipeline
+message: If you use this repository, please cite the associated manuscript.
+authors:
+  - family-names: Babas
+    given-names: Rami
+repository-code: https://github.com/your-username/breast-cancer-ecm-survival
+year: 2026
+license: NOASSERTION

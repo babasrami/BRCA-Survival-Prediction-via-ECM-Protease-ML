@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breast-cancer-ecm-survival"
+version = "0.1.0"
+description = "Breast cancer ECM protease survival analysis pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Rami Babas" }
+]
+dependencies = [
+  "pandas",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+  "openpyxl",
+  "lifelines",
+  "scikit-survival",
+  "seaborn",
+  "networkx",
+  "joblib",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
